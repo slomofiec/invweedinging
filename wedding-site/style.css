@@ -1,0 +1,83 @@
+/* FORMULARZ RSVP */
+.rsvp-wrap {
+  background: linear-gradient(160deg, var(--navy) 0%, var(--blue-deep) 100%);
+  padding: clamp(60px, 9vw, 100px) clamp(24px, 7vw, 72px);
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+}
+.rsvp-inner { max-width: 660px; margin: 0 auto; position: relative; }
+.rsvp-wrap h2 { color: var(--white); margin-bottom: 12px; }
+.rsvp-desc { font-size: 14px; color: var(--sky-mid); margin-bottom: 32px; line-height: 1.7; }
+
+#f { display: flex; flex-direction: column; gap: 18px; }
+#f label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 10px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--sky-mid);
+}
+#f label.w {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--white);
+  cursor: pointer;
+}
+#f input:not([type="radio"]):not([type="checkbox"]),
+#f textarea {
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid rgba(184, 212, 234, .25);
+  color: var(--white);
+  padding: 13px 15px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  outline: none;
+  transition: border-color .2s, background .2s;
+}
+#f input:focus, #f textarea:focus {
+  border-color: var(--sky-mid);
+  background: rgba(255, 255, 255, .11);
+}
+#f fieldset {
+  border: 1px solid rgba(184, 212, 234, .2);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#f legend {
+  font-size: 10px;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--sky-mid);
+  padding: 0 8px;
+}
+#f input[type="radio"], #f input[type="checkbox"] {
+  accent-color: var(--sky-mid);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+#wiecej {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 6px;
+}
+#wiecej[hidden] { display: none; }
+.hp { position: absolute; left: -9999px; opacity: 0; height: 0; }
+.rsvp-note { font-size: 12px; color: var(--sky-mid); opacity: .85; margin-top: 4px; }
+#st {
+  min-height: 20px;
+  font-size: 13px;
+  color: #a8e0c9;
+  margin-top: 6px;
+}
